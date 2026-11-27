@@ -20,7 +20,7 @@ Sou **nutricionista** e estou migrando para a área de **tecnologia**. Hoje curs
 |---|---|
 | [trabalho4-redes](https://github.com/coutothaiss-tech/trabalho4-redes) | Rede empresarial de uma clínica com 4 VLANs, Router-on-a-Stick e troubleshooting documentado |
 | [Clínica NuFit-Lan](https://github.com/coutothaiss-tech/Clinica-NuFit-Lan) | Rede local de uma clínica de nutrição no Cisco Packet Tracer |
-| [escalador-so](https://github.com/coutothaiss-tech/escalador-so) | Simulador de escalonamento de processos (FCFS, SJF, Prioridade e Round Robin) em Python |
+| [escalonador-so](https://github.com/coutothaiss-tech/escalonador-so) | Simulador de escalonamento de processos (FCFS, SJF, Prioridade e Round Robin) em Python |
 | [trabalho4-docker](https://github.com/coutothaiss-tech/trabalho4-docker) | Aplicação conteinerizada com Docker para a disciplina de Sistemas Operacionais |
 
 ## 🌱 Um pouco mais sobre mim
